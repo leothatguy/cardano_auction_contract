@@ -1,0 +1,10 @@
+# Aiken compilation artifacts
+artifacts/
+# Aiken's project working directory
+build/
+# Aiken's default documentation export
+docs/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
